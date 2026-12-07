@@ -1,0 +1,7 @@
+packages: []
+
+allowBuilds:
+  esbuild: true
+  msw: false
+  '@vgpu/adapter-node': true
+  webgpu: true

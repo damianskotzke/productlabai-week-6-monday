@@ -1,0 +1,7 @@
+src/routeTree.gen.ts
+dist/
+node_modules/
+.turbo/
+coverage/
+pnpm-lock.yaml
+.pnpm-store/
