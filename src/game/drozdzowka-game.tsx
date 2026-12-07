@@ -822,7 +822,7 @@ export function DrozdzowkaGame() {
             <h1
               className={`absolute top-[calc(50%-249.5px)] left-[calc(50%-13.4px)] -translate-x-1/2 font-blackletter text-[446.863px] leading-[normal] font-normal tracking-[-26.8118px] whitespace-nowrap motion-safe:duration-1000 ${fadeIn}`}
             >
-              Dróżdżowka
+              Drożdżówka
             </h1>
             <p
               className={`absolute top-[726px] left-1/2 -translate-x-1/2 font-pixel text-[24px] leading-[normal] tracking-[-1.44px] whitespace-nowrap motion-safe:delay-500 motion-safe:duration-700 ${fadeIn}`}

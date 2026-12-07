@@ -1,4 +1,4 @@
-# Dróżdżowka
+# Drożdżówka
 
 A small browser game. Move the fork, bounce the fruit, and eat all the pastries.
 
