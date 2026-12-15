@@ -5,3 +5,6 @@ allowBuilds:
   msw: false
   '@vgpu/adapter-node': true
   webgpu: true
+
+overrides:
+  '@modelcontextprotocol/server@<2.3.0': ^2.3.0
